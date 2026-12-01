@@ -118,6 +118,7 @@ code { color: var(--ink); background: transparent; font-size: .92em; padding: 0;
   .career-item { grid-template-columns: 1fr; gap: .4rem; }
 }
 @media (max-width: 520px) {
+  .hero-image { max-width: 200px; }
   .principle-grid { grid-template-columns: 1fr; }
   .research-block { grid-template-columns: 52px 1fr; gap: .7rem; }
 }
