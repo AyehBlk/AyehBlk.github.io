@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - googlee270419a66544d1f.html
 
 website:
   title: "Ayeh Bolouki, PhD"
