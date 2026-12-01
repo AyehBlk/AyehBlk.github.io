@@ -1,0 +1,49 @@
+---
+title: "Software"
+---
+
+
+<p class="kicker">OPEN TOOLS · RESEARCH PLATFORMS · PROTEOMICS</p>
+
+I design and develop scientific software that translates complex research requirements into practical, reproducible computational tools. My work ranges from bioinformatics platforms and machine-learning workflows to structural analysis utilities and proteomics data handling. My data formats are on the [Data infrastructure](data-infrastructure.qmd) page.
+
+::: {.software-entry}
+<p class="kicker">RNA-SEQ · MACHINE LEARNING · BIOMARKER DISCOVERY</p>
+## RAPTOR
+
+A Python-based platform for reproducible RNA-seq analysis, multi-dataset harmonisation, statistical modelling, and machine-learning-assisted biomarker discovery.
+
+Initiated in 2023 during my postdoctoral research at the University of Namur and UCLouvain, RAPTOR has continued to evolve through independent development. Its architecture includes reusable components for data acquisition, quality control, normalisation, transformation, dataset integration, meta-analysis, biomarker identification, and clinical validation workflows.
+
+**Engineering:** Python, scikit-learn, PyTorch, CLI, HPC/SLURM, PyPI, automated testing, CI/CD. The project includes a substantial automated test suite.
+
+[GitHub repository](https://github.com/AyehBlk/RAPTOR)
+:::
+
+::: {.software-entry}
+<p class="kicker">STRUCTURAL BIOINFORMATICS · PYTHON</p>
+## BondForge
+
+An open-source Python toolkit for automated analysis of protein interactions and computational assessment of mutagenesis effects.
+
+Developed during my postdoctoral appointment at the GIGA Center, University of Liège, BondForge supports the identification and characterisation of more than 20 types of protein interactions. It was applied to NIK kinase structure–function investigations, helping connect computational predictions with experimental research.
+
+**Engineering:** Python, AlphaFold, PyMOL, structural analysis, CLI development, modular components, reproducible workflows.
+
+[Project information](career.qmd#bondforge)
+:::
+
+::: {.software-entry}
+<p class="kicker">PROTEOMICS · DESKTOP APPLICATION · PYTHON</p>
+## PTERO
+
+**Proteomics Tool for Exploratory Research & Optimisation** — a Python-based desktop application for mass spectrometry data conversion, structured storage, spectral visualisation, and quantitative proteomics analysis.
+
+PTERO integrates data import and conversion workflows with mzZarr-based storage, spectrum exploration, peptide and protein identification review, abundance analysis, and statistical components for differential protein abundance.
+
+[Project website](https://ayehblk.github.io/ptero-website/) · [GitHub](https://github.com/AyehBlk/ptero-releases)
+:::
+
+## Software engineering principles
+
+Modular architecture · Automated testing · Version control · Documentation · Reproducible workflows · Data validation · Metadata and provenance · FAIR-aligned research data management

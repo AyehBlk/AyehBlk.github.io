@@ -1,0 +1,99 @@
+---
+title: "About"
+---
+
+
+<p class="kicker">SCIENTIFIC BACKGROUND · APPROACH · INTERESTS</p>
+
+I am a bioinformatician and computational biologist with a PhD and more than six years of professional experience across academic research, postdoctoral appointments, bioinformatics platform management, and independent scientific software development.
+
+My scientific journey began in experimental molecular biology. During my PhD, I investigated early mammalian development and the molecular mechanisms associated with reproductive dysfunction in a mouse model of maternal metabolic disease. Working at the bench gave me a strong appreciation of experimental design, biological complexity, and the practical needs of researchers.
+
+I gradually moved toward computational biology, where I found an opportunity to combine biological reasoning with programming, statistics, and data science. Since then, I have worked across transcriptomics, proteomics, multi-omics integration, machine learning, biomarker discovery, and structural bioinformatics.
+
+Today, I focus on both research analysis and the development of scientific software. I am particularly interested in transforming one-off analyses into modular, documented, tested, and reusable tools and automated workflows.
+
+## What guides my work
+
+::: {.principle-grid}
+::: {.principle}
+**Biology first**
+
+Computational methods should answer meaningful biological questions. I aim to keep experimental context and biological interpretation central to every analysis.
+:::
+::: {.principle}
+**Software with purpose**
+
+I build tools and design workflows around real research needs, with an emphasis on modular architecture, validation, testing, and maintainability.
+:::
+::: {.principle}
+**Reproducibility by design**
+
+Transparent workflows, data provenance, clear documentation, and FAIR data principles are essential to trustworthy research.
+:::
+::: {.principle}
+**Collaborative science**
+
+I enjoy working between experimental researchers, bioinformaticians, software engineers, and data scientists, translating needs across disciplines.
+:::
+:::
+
+## Areas of expertise and tools
+
+**Languages:** Python, R, Bash, SQL
+
+### Bioinformatics and multi-omics
+
+I work across transcriptomics, epitranscriptomics, epigenomics, and proteomics, with a focus on RNA-seq, bulk and single-cell transcriptomics, differential expression, pathway analysis, and WGCNA.
+
+- **Transcriptomics (R):** `affy` for microarray preprocessing, `limma`, `DESeq2`, `edgeR`, `WGCNA`
+- **Single-cell transcriptomics:** scRNA-seq analysis
+- **Epitranscriptomics:** RNA modification analysis
+- **Epigenomics:** DNA methylation and ChIP-seq analysis
+- **Proteomics (R):** `MSnbase`, `limma`
+- **Mass spectrometry:** LC-MS/MS, DDA/DIA, quantitative proteomics, data formats and processing
+
+### Multi-omics integration
+
+I combine omics layers at three stages, depending on the question and the data.
+
+- **Early integration (feature concatenation):** join the omics features into one matrix before modelling, then use models such as elastic net or random forest. Tools: `scikit-learn`, `glmnet`
+- **Intermediate integration (joint latent models):** learn shared factors across omics layers. Tools: `MOFA2` (R) and `mofapy2` (Python), `mixOmics` (DIABLO, sPLS-DA), `iClusterPlus`
+- **Late integration (separate models, combined predictions):** train one model per omics layer, then combine their predictions by stacking or ensembling. Tools: `scikit-learn`
+
+### Machine learning and statistics
+
+Predictive modelling, feature selection, nested cross-validation, ensemble learning, model evaluation, and biomarker discovery.
+
+- **Python:** `numpy`, `pandas`, `scikit-learn`, `scipy`, `matplotlib`
+- **Deep learning:** `PyTorch`, `scikit-learn`
+
+### Structural bioinformatics
+
+AlphaFold, molecular docking, protein interactions, and computational mutagenesis.
+
+- AlphaFold, PyMOL
+
+### Scientific software engineering
+
+Software architecture, package development, CLI and desktop applications, and testing.
+
+- **Languages:** Python, R
+- **Version control and CI/CD:** Git, GitHub Actions
+- **Testing:** `pytest`
+
+### Scientific data engineering and data management
+
+Data ingestion, ETL, harmonisation, metadata, validation, provenance, and FAIR data.
+
+- **Data formats:** Zarr, Apache Parquet
+
+### Pipelines and workflows
+
+- **Workflow managers:** Nextflow
+- **Containers and environments:** Docker, Conda
+- **High-performance computing:** SLURM
+
+## Beyond the code
+
+I value teaching, mentoring, and scientific communication. I have taught bioinformatics to Master's students, supervised graduate research, and supported researchers in developing computational skills and interpreting biological data.

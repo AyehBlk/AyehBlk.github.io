@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Ayeh Bolouki, PhD"
+  description: "Bioinformatics specialist, computational biologist, and scientific software developer."
+  navbar:
+    pinned: true
+    background: "#ECEBE7"
+    foreground: "#17191C"
+    title: "AYEH BOLOUKI"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: software.qmd
+        text: Software
+      - href: data-infrastructure.qmd
+        text: Data infrastructure
+      - href: career.qmd
+        text: Career
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/AyehBlk
+        aria-label: GitHub
+  page-footer:
+    left: "Ayeh Bolouki, PhD"
+    right: "Bioinformatics · Computational Biology · Scientific Software"
+  search: false
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+
+execute:
+  freeze: auto

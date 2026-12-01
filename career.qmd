@@ -1,0 +1,87 @@
+---
+title: "Career"
+---
+
+
+<p class="kicker">ACADEMIC RESEARCH · COMPUTATIONAL SCIENCE · SOFTWARE DEVELOPMENT</p>
+
+My career has evolved from experimental molecular biology to computational and structural biology, and then to scientific software engineering. Each role has added a different perspective on how computational methods can support research.
+
+::: {.career-item}
+<div class="career-date">FEB 2026 — PRESENT</div>
+<div>
+<h2>Independent Bioinformatics & Scientific Software Developer</h2>
+<p class="career-org">Freelance / Self-employed · Belgium</p>
+Independent work in bioinformatics, computational biology, scientific software engineering, and multi-omics data analysis. Current work includes mzZarr, PTERO, and collaborative transcriptomics and microbiome projects.
+
+- Design and development of scientific software and reusable components
+- Mass spectrometry data formats, conversion, storage, and analysis
+- Bioinformatics and statistical analysis for collaborative research
+- Software validation, testing, documentation, and delivery
+</div>
+:::
+
+::: {.career-item}
+<div class="career-date">FEB 2025 — FEB 2026</div>
+<div>
+<h2>Postdoctoral Researcher — Computational & Structural Biology</h2>
+<p class="career-org">GIGA Center, University of Liège · Belgium</p>
+Led computational structural biology analyses of NIK kinase, combining protein structure prediction, molecular docking, interaction analysis, and computational mutagenesis. Developed BondForge, an open-source Python toolkit for protein interaction analysis. Worked closely with experimental researchers to interpret computational findings alongside RT-PCR, Western blotting, co-immunoprecipitation, protein expression, phosphorylation, and cellular localisation studies.
+
+<h3 id="bondforge">Selected software: BondForge</h3>
+An open-source Python toolkit for automated analysis of more than 20 protein interaction types and computational assessment of mutation-associated structural effects.
+</div>
+:::
+
+::: {.career-item}
+<div class="career-date">MAR 2023 — JAN 2025</div>
+<div>
+<h2>Postdoctoral Researcher — Multi-Omics Integration & Biomarker Discovery</h2>
+<p class="career-org">University of Namur & UCLouvain · Belgium</p>
+Designed and implemented RNA-seq and transcriptomics workflows, integrated transcriptomic and proteomic datasets, and applied statistical and machine-learning methods to biomarker discovery in tauopathy and Alzheimer's disease research.
+
+- Developed reproducible RNA-seq workflows and reusable Python/R components
+- Applied feature selection, classification, cross-validation, and model evaluation
+- Investigated cell-type composition and cell-intrinsic expression changes
+- Conducted LC-MS/MS proteomics and integrated DDA/DIA results with transcriptomics
+- Trained Master's students in NGS analysis and computational workflows
+
+<h3>Selected software: RAPTOR</h3>
+Initiated in 2023 as a Python platform for reproducible RNA-seq analysis and machine-learning-assisted biomarker discovery; independently developed further beyond the appointment.
+</div>
+:::
+
+::: {.career-item}
+<div class="career-date">2020 — 2022</div>
+<div>
+<h2>Bioinformatics Platform Manager & Researcher</h2>
+<p class="career-org">Shiraz University of Medical Sciences · Iran</p>
+Managed a bioinformatics analysis facility supporting genomics, transcriptomics, proteomics, and multi-omics research. Designed and maintained project-specific workflows, coordinated concurrent computational projects, and managed HPC workloads using Linux and SLURM. Supervised and trained graduate researchers in bioinformatics, workflow execution, and data interpretation.
+</div>
+:::
+
+::: {.career-item}
+<div class="career-date">2014 — 2020</div>
+<div>
+<h2>PhD Researcher — Early Mammalian Development & Molecular Biology</h2>
+<p class="career-org">Shiraz University of Medical Sciences · Iran</p>
+Conducted experimental research on preimplantation embryo development, blastocyst implantation, uterine receptivity, and reproductive dysfunction in a mouse model of maternal metabolic disease. Combined molecular and cellular biology techniques with quantitative microscopy, stereology, and computational gene-expression analysis.
+
+**Methods:** qPCR, Western blotting, immunohistochemistry, histology, embryo recovery, stereology, GEO data mining, pathway analysis, and epigenetics.
+</div>
+:::
+
+## Education
+
+::: {.education-row}
+**PhD, Clinical Biochemistry**  
+Shiraz University of Medical Sciences, Iran · 2014–2020
+:::
+::: {.education-row}
+**MSc, Biochemistry**  
+Iran · 2010–2012
+:::
+::: {.education-row}
+**BSc, Human Genetics**  
+Iran · 2006–2010
+:::

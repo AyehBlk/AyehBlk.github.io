@@ -1,0 +1,100 @@
+---
+title: "Research"
+---
+
+
+<p class="kicker">BIOLOGICAL QUESTIONS · COMPUTATIONAL METHODS · DISCOVERY</p>
+
+My research experience spans molecular biology, transcriptomics, proteomics, multi-omics integration, machine learning, and structural biology. Across these fields, I use computational approaches to investigate biological mechanisms, discover candidate biomarkers, and connect molecular patterns with experimental evidence.
+
+::: {.research-block}
+<div class="research-number">01</div>
+<div>
+<h2>Multi-omics & neuroinflammation</h2>
+I have worked on transcriptomic and proteomic integration in tauopathy and Alzheimer's disease research, investigating molecular signatures associated with tau-driven neuroinflammation and candidate biomarkers including GBP2B.
+
+**Methods:** RNA-seq, differential expression, pathway enrichment, cell-type deconvolution, LC-MS/MS, proteomics, multi-omics integration, biomarker evaluation.
+
+[GBP2B olfactory tauopathy project](https://github.com/AyehBlk/gbp2b-olfactory-tauopathy)
+</div>
+:::
+
+::: {.research-block}
+<div class="research-number">02</div>
+<div>
+<h2>Transcriptomics, machine learning & biomarker discovery</h2>
+I develop computational approaches for analysing high-dimensional gene-expression datasets, integrating multiple studies, selecting features, and evaluating predictive models for biomarker discovery.
+
+**Methods:** RNA-seq, GEO/TCGA data, limma, DESeq2, edgeR, WGCNA, scikit-learn, PyTorch, nested cross-validation, ROC/AUC.
+</div>
+:::
+
+::: {.research-block}
+<div class="research-number">03</div>
+<div>
+<h2>Structural & computational biology</h2>
+During my postdoctoral research at the GIGA Center, University of Liège, I investigated NIK kinase structure–function relationships using protein structure prediction, molecular docking, interaction analysis, and computational mutagenesis, integrating predictions with experimental findings.
+
+**Methods:** AlphaFold, molecular docking, PyMOL, protein interaction analysis, computational mutagenesis, structure–function analysis.
+</div>
+:::
+
+::: {.research-block}
+<div class="research-number">04</div>
+<div>
+<h2>Proteomics & mass spectrometry</h2>
+My work includes LC-MS/MS data processing and quantitative proteomics, including DDA and DIA datasets. I am also interested in data infrastructure and software that make mass spectrometry data easier to store, inspect, and analyse.
+
+**Methods:** LC-MS/MS, MaxQuant, PEAKS, MSstats, DEP, proDA, missing-data analysis, quantitative proteomics.
+</div>
+:::
+
+::: {.research-block}
+<div class="research-number">05</div>
+<div>
+<h2>Early development, molecular biology & epigenetics</h2>
+My PhD research investigated early embryo development, implantation, uterine receptivity, and the molecular mechanisms associated with maternal metabolic disease. This work combined experimental molecular biology with quantitative and computational analysis.
+
+**Methods:** qPCR, Western blotting, immunohistochemistry, histology, stereology, GEO data mining, gene-expression and pathway analysis.
+</div>
+:::
+
+::: {.research-block}
+<div class="research-number">06</div>
+<div>
+<h2>Transcriptomics in NAFLD progression</h2>
+A collaborative research project examining stage-associated molecular changes in fatty liver disease, with a focus on context-dependent inflammatory and proliferative responses involving CDKN1A and c-MYC.
+
+**Methods:** GEO datasets, differential expression, WGCNA, protein-interaction networks, pathway enrichment, experimental validation.
+
+[Analysis repository](https://github.com/AyehBlk/NAFLD-transcriptomics-analysis)
+</div>
+:::
+
+::: {.research-block}
+<div class="research-number">07</div>
+<div>
+<h2>Epigenetics of PTSD and neurodegeneration</h2>
+I combined three kinds of public data from blood samples of people with PTSD: gene expression, miRNA and DNA methylation. The goal was to understand why PTSD raises the risk of neurodegenerative disease. Genes targeted by the changed miRNAs were linked to several neurodegenerative diseases, and the APP/CaN/NFAT pathway was out of balance. The methylation enzymes DNMT3a and KMT2D were up, and the circadian gene CLOCK was up and hypomethylated. Together the results point to a feedback loop between oxidative stress, circadian rhythm, the miR-17 and miR-15/107 families, and these epigenetic enzymes.
+
+**Methods:** GEO data, integration of expression, miRNA and DNA methylation arrays, differential analysis, miRNA target analysis, pathway enrichment.
+
+*Bolouki A, Rahimi M, Azarpira N, Baghban F. Psychiatric Genetics (2023), 33(5):167–181. First author.*
+
+[Paper (DOI)](https://doi.org/10.1097/YPG.0000000000000340) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/37222234/)
+</div>
+:::
+
+::: {.research-block}
+<div class="research-number">08</div>
+<div>
+<h2>Alcohol, cellular senescence and immune signaling</h2>
+A network analysis of gene expression data from alcohol use disorder. Alcohol changed the activity of many genes, especially those that control the cell cycle and cellular senescence. The affected pathways include NF-κB, FOXO, mTOR, P53, calcium and PPAR signaling. This points to possible targets for prevention and treatment. I advised the thesis behind this work.
+
+**Methods:** GEO microarray data, functional enrichment, WGCNA, module analysis, hub gene identification.
+
+*Moosavi SS, Bolouki A, Azarpira N, Reiszadeh Jahromi S. Journal of Studies on Alcohol and Drugs (2026), 87(4):655–668.*
+
+[Paper (DOI)](https://doi.org/10.15288/jsad.25-00168)
+</div>
+:::

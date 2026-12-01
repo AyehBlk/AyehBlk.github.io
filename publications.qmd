@@ -1,0 +1,32 @@
+---
+title: "Publications"
+---
+
+
+<p class="kicker">PEER-REVIEWED RESEARCH · PREPRINTS · MANUSCRIPTS</p>
+
+My publications reflect research across molecular biology, epigenetics, neuroinflammation, transcriptomics, and reproductive biology.
+
+**11 peer-reviewed publications · 7 first-author publications**, according to the CV supplied for this website.
+
+## Selected first-author publications
+
+1. **Bolouki A**, Dourte M, Dieu M, Magomadov M, Paître E, Suelves N, Renard P, Kienlen-Campard P. *An Early Olfactory Transcriptomic Signature of Tauopathy: Gbp2b Emerges as a Candidate Biomarker of Tau-Driven Neuroinflammation.* bioRxiv (2025). Preprint.
+2. **Bolouki A**, Rahimi M, Azarpira N, Baghban F. *Integrated multi-omics analysis identifies epigenetic alteration related to neurodegeneration development in post-traumatic stress disorder patients.* Psychiatric Genetics (2023), 33(5):167–181. [DOI](https://doi.org/10.1097/YPG.0000000000000340)
+3. **Bolouki A.** *Role of epigenetic modification in the intergeneration transmission of war trauma.* Indian Journal of Clinical Biochemistry (2022).
+4. **Bolouki A**, Zal F. *Impact of war on fertility.* Archives of Iranian Medicine (2020).
+5. **Bolouki A**, Zal F, Mostafavi-pour Z, Bakhtari A. *Protective effects of quercetin on uterine receptivity markers and blastocyst implantation rate in diabetic pregnant mice.* Taiwanese Journal of Obstetrics and Gynecology (2020).
+6. **Bolouki A**, Zal F, Alaee S. *Ameliorative effects of quercetin on preimplantation embryo development in diabetic pregnant mice.* Journal of Obstetrics and Gynaecology Research (2019).
+7. **Bolouki A**, Zal F, Bordbar H. *Ameliorative effects of quercetin on folliculogenesis in diabetic mice: a stereological study.* Gynecological Endocrinology (2019).
+
+## Selected co-author publications
+
+8. Moosavi S, **Bolouki A** (thesis advisor), Azarpira N, Jahromi S. *Transcriptomic Network Analysis Reveals Alcohol-Related Regulation of Cellular Senescence and Immune Signaling Pathways.* Journal of Studies on Alcohol and Drugs (2026), 87(4):655–668. [DOI](https://doi.org/10.15288/jsad.25-00168)
+9. Giroud J, Delvaux P, De Schutter C, Martin N, Rouget R, **Bolouki A**, et al. *Targeting ATF6α attenuates UVB-induced senescence and improves skin homeostasis by controlling IL8.* Cell Death & Disease (2025).
+
+## Manuscripts under review or in preparation
+
+- **Bolouki A**, Moayedfard Z, Azarpira N. *The CDKN1A-c-MYC Axis Controls Context-Dependent Inflammation and Proliferation in NAFLD Progression.*
+- **Bolouki A**, Rahimi M, Shamsdin SA, Baghban F, Azarpira N. *Integrative exosomics analysis uncovers immune regulatory roles of exosomal miRNAs derived from mDCs and T cells.*
+- **Bolouki A**, Kasraeian M, Azarpira N. *The miRNAs interactome analysis reveals a graft-host disease-like pattern in early-onset preeclampsia.*
+

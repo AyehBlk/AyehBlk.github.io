@@ -1,0 +1,32 @@
+---
+title: "Teaching & Mentoring"
+---
+
+
+<p class="kicker">SCIENTIFIC TRAINING · SUPERVISION · KNOWLEDGE SHARING</p>
+
+I enjoy helping students and researchers build confidence with computational methods and understand how analytical choices connect to biological interpretation.
+
+## Teaching Assistant — Bioinformatics
+
+**University of Namur, Belgium · Master's Biomedicine Programme · 2024**
+
+Delivered practical bioinformatics training covering:
+
+- NGS technologies and RNA-seq analysis
+- R and Bioconductor
+- Sequence alignment and phylogenetics
+- AlphaFold structure prediction
+- PyMOL scripting and structural visualisation
+
+Guided students through computational exercises using biological datasets, connecting theory with reproducible workflows and interpretation.
+
+## Thesis supervision
+
+**Shiraz University of Medical Sciences, Iran · 2023–2025**
+
+Supervised two graduate research theses, one PhD and one MSc, providing scientific and technical guidance in computational biology, bioinformatics analysis, research methodology, interpretation, and scientific communication.
+
+## Researcher training
+
+At Shiraz University of Medical Sciences and during postdoctoral research, I also supported graduate researchers and multidisciplinary teams with bioinformatics methods, HPC-based analysis, workflow execution, and data interpretation.

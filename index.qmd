@@ -1,0 +1,234 @@
+---
+pagetitle: "Ayeh Bolouki, PhD · Bioinformatics and scientific software"
+page-layout: full
+---
+
+::: {.hero-shell}
+::: {.hero-image}
+![](images/ayeh-bolouki.jpg){fig-alt="Portrait of Ayeh Bolouki, PhD, smiling, in an office."}
+:::
+::: {.hero-text}
+<p class="kicker">BIOINFORMATICS · COMPUTATIONAL BIOLOGY · MACHINE LEARNING FOR BIOMARKERS</p>
+
+# Turning multi-omics data into **biomarkers and tools you can trust.**
+
+I'm **Ayeh Bolouki, PhD**, a computational biologist and bioinformatician. I work across transcriptomics, proteomics, and epigenomics, and I use machine learning with leakage-aware validation, so the biomarkers I find are less likely to be overfitted.
+
+I also build the software behind this work: reusable, tested pipelines and tools and data infrastructure such as RAPTOR, PTERO, and mzZarr. I combine biological reasoning with data science, so the results make sense to both bench scientists and engineers.
+
+<div class="hero-actions">
+[Explore my work](research.qmd){.btn .btn-dark}
+[Get in touch](contact.qmd){.text-link}
+</div>
+:::
+::: {.editor-band}
+```{=html}
+<div class="editor" id="editor">
+<div class="editor-top">
+<span class="editor-dots"><span class="code-dot r"></span><span class="code-dot y"></span><span class="code-dot g"></span></span>
+<span class="editor-tab">ayeh_bolouki.py</span>
+<button type="button" class="replay" id="replay">↻ replay</button>
+</div>
+<div class="editor-body">
+<pre class="gutter" id="gutter" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29</pre>
+<pre class="code" id="intro-code"><span class="k">from</span> <span class="n">passion</span> <span class="k">import</span> <span class="f">transform_data_into_discovery</span>
+<span class="k">from</span> <span class="n">curiosity</span> <span class="k">import</span> *
+<span class="sp"></span>
+<span class="k">class</span> <span class="cl">AyehBolouki</span>(<span class="cl">ComputationalBiologist</span>):
+    <span class="d">"""</span>
+    <span class="d">INPUT:   raw big data, complex biological questions</span>
+    <span class="d">PROCESS: Python + R + algorithms + coffee (almost always cold)</span>
+    <span class="d">OUTPUT:  insights, tools, open source, publications</span>
+    <span class="d">"""</span>
+<span class="sp"></span>
+    <span class="v">name</span>   = <span class="s">"Ayeh Bolouki, PhD"</span>
+    <span class="v">title</span>  = <span class="s">"Computational Biologist &amp; Bioinformatician"</span>
+    <span class="v">base</span>   = <span class="s">"Belgium"</span>
+    <span class="v">motto</span>  = <span class="s">"Making free science for everybody around the world"</span>
+    <span class="v">tools</span>  = [<span class="s">"RAPTOR"</span>, <span class="s">"PTERO"</span>, <span class="s">"mzZarr"</span>, <span class="s">"BondForge"</span>]
+    <span class="v">bridge</span> = [<span class="s">"wet-lab"</span>, <span class="s">"dry-lab"</span>]
+<span class="sp"></span>
+    <span class="k">def</span> <span class="f">research</span>(<span class="a">self</span>, <span class="a">question</span>):
+        <span class="k">while not</span> solved:
+            self.<span class="f">code</span>()
+            self.<span class="f">experiment</span>()
+            self.<span class="f">iterate</span>()
+        <span class="k">return</span> breakthrough
+<span class="sp"></span>
+<span class="pr">&gt;&gt;&gt;</span> ayeh = <span class="cl">AyehBolouki</span>()
+<span class="pr">&gt;&gt;&gt;</span> <a class="cmd" href="research.html">ayeh.show_research()</a>
+<span class="pr">&gt;&gt;&gt;</span> <a class="cmd" href="software.html">ayeh.show_software()</a>
+<span class="pr">&gt;&gt;&gt;</span> <a class="cmd" href="contact.html">ayeh.get_in_touch()</a>
+<span class="pr">&gt;&gt;&gt;</span> </pre>
+</div>
+<div class="editor-status"><span>● ayeh_bolouki.py</span><span>Python 3 · UTF-8 · <span id="ln">Ln 29</span></span></div>
+</div>
+
+<script>
+(function () {
+  var pre = document.getElementById("intro-code");
+  var gutter = document.getElementById("gutter");
+  var ln = document.getElementById("ln");
+  var btn = document.getElementById("replay");
+  var box = document.getElementById("editor");
+  if (!pre) return;
+
+  // Read the finished, highlighted code from the page, so it also shows without JavaScript.
+  var tokens = [];
+  Array.prototype.forEach.call(pre.childNodes, function (n) {
+    tokens.push({
+      tag: n.nodeType === 1 ? n.tagName.toLowerCase() : "",
+      c: n.nodeType === 1 ? n.className : "",
+      href: n.nodeType === 1 ? n.getAttribute("href") : null,
+      t: n.textContent
+    });
+  });
+  var totalLines = pre.textContent.split("\n").length;
+
+  var cursor = document.createElement("span");
+  cursor.className = "cursor";
+  var timer = null;
+  pre.style.minHeight = pre.offsetHeight + "px";
+
+  function setLines(n) {
+    var out = [];
+    for (var k = 1; k <= n; k++) out.push(k);
+    gutter.textContent = out.join("\n");
+    ln.textContent = "Ln " + n;
+  }
+  setLines(totalLines);
+
+  function play() {
+    clearTimeout(timer);
+    pre.textContent = "";
+    pre.appendChild(cursor);
+    var i = 0, j = 0, node = null, lines = 1;
+    setLines(1);
+    function next() {
+      if (i >= tokens.length) { setLines(totalLines); return; }
+      var tk = tokens[i];
+      if (j === 0) {
+        if (tk.tag) {
+          node = document.createElement(tk.tag);
+          if (tk.c) node.className = tk.c;
+          if (tk.href) node.setAttribute("href", tk.href);
+        } else {
+          node = document.createTextNode("");
+        }
+        pre.insertBefore(node, cursor);
+      }
+      var blank = tk.t.trim() === "";
+      var chunk = blank ? tk.t : tk.t.slice(j, j + 3);
+      if (node.nodeType === 3) node.nodeValue += chunk; else node.textContent += chunk;
+      j += blank ? tk.t.length : 3;
+      var breaks = (chunk.match(/\n/g) || []).length;
+      if (breaks) { lines += breaks; setLines(lines); }
+      var delay = breaks ? 80 : (blank ? 0 : 12 + Math.random() * 14);
+      if (j >= tk.t.length) { i++; j = 0; }
+      timer = setTimeout(next, delay);
+    }
+    next();
+  }
+
+  btn.addEventListener("click", play);
+
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce) return;
+  if ("IntersectionObserver" in window) {
+    var started = false;
+    new IntersectionObserver(function (entries, obs) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting && !started) { started = true; obs.disconnect(); play(); }
+      });
+    }, { threshold: 0.35 }).observe(box);
+  } else {
+    setTimeout(play, 500);
+  }
+})();
+</script>
+```
+:::
+:::
+
+## A multidisciplinary scientific path
+
+From experimental molecular biology to computational and structural biology, my career has been shaped by one central interest: understanding biological systems and developing better ways to study them.
+
+I work at the intersection of **bioinformatics, scientific data engineering, machine learning, and research software development**. I enjoy translating scientific needs into computational workflows, analytical platforms, and open tools.
+
+::: {.section-link-row}
+**Work areas**
+Bioinformatics · Computational biology · Life-science data science · Machine learning & AI · Biomarker discovery · Multi-omics integration
+
+[Discover my research →](research.qmd)
+:::
+
+## Selected software and data infrastructure
+
+::: {.software-feature-grid}
+::: {.software-feature}
+<p class="kicker">RNA-SEQ · MACHINE LEARNING</p>
+<h3>RAPTOR</h3>
+A modular platform for reproducible RNA-seq analysis, multi-dataset integration, predictive modelling, and biomarker discovery.
+
+[Explore RAPTOR](https://github.com/AyehBlk/RAPTOR)
+:::
+::: {.software-feature}
+<p class="kicker">STRUCTURAL BIOINFORMATICS</p>
+<h3>BondForge</h3>
+An open-source Python toolkit for protein interaction analysis and computational assessment of mutation-associated structural effects.
+
+[Explore BondForge](career.qmd#bondforge)
+:::
+::: {.software-feature}
+<p class="kicker">MASS SPECTROMETRY</p>
+<h3>PTERO</h3>
+A Python-based desktop application for mass spectrometry data handling and proteomics analysis.
+
+[Explore PTERO](software.qmd)
+:::
+::: {.software-feature}
+<p class="kicker">DATA ENGINEERING · METADATA</p>
+<h3>mzZarr</h3>
+A vendor-independent data format that keeps mass spectrometry data, its structure, and its metadata together, so large datasets stay organised and easy to share.
+
+[Explore mzZarr](data-infrastructure.qmd)
+:::
+:::
+
+::: {.closing-note}
+<p class="kicker">COLLABORATION & INQUIRIES</p>
+## Bridging biological research and computational innovation.
+
+I am open to scientific collaborations and conversations around bioinformatics, research software, and reproducible computational workflows.
+
+[Contact me →](contact.qmd)
+:::
