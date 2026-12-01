@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Ayeh Bolouki, PhD"
+  site-url: https://ayehblk.github.io
   description: "Bioinformatics specialist, computational biologist, and scientific software developer."
   navbar:
     pinned: true
