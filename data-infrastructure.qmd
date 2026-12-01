@@ -1,0 +1,24 @@
+---
+title: "Data infrastructure"
+---
+
+<p class="kicker">DATA FORMATS · METADATA · OMICS DATA MANAGEMENT</p>
+
+Good research software depends on well-structured data. This page collects the data infrastructure I design for omics research: formats and storage systems that keep large datasets, their structure, and their metadata organised, reproducible, and easy to share. More data infrastructure for omics is planned.
+
+::: {.software-entry}
+<p class="kicker">MASS SPECTROMETRY · DATA FORMAT · METADATA</p>
+## mzZarr
+
+A proposed vendor-independent mass spectrometry data format combining Zarr v3 numerical arrays with Apache Parquet metadata.
+
+The v1.0 specification defines structured storage for mass-to-charge values, peak intensities, spectrum boundaries, and per-spectrum metadata, with optional ion-mobility support and data-integrity requirements.
+
+**Engineering:** Zarr v3, Apache Parquet, data schema design, metadata and provenance, data-integrity validation.
+
+[GitHub repository](https://github.com/AyehBlk/mzZarr)
+:::
+
+## Data management principles
+
+Structured schemas · Metadata and provenance · Data validation · Versioned specifications · Reproducible workflows · FAIR-aligned research data management

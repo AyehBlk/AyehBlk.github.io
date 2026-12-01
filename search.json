@@ -1,0 +1,198 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching & Mentoring",
+    "section": "",
+    "text": "SCIENTIFIC TRAINING · SUPERVISION · KNOWLEDGE SHARING\nI enjoy helping students and researchers build confidence with computational methods and understand how analytical choices connect to biological interpretation."
+  },
+  {
+    "objectID": "teaching.html#teaching-assistant-bioinformatics",
+    "href": "teaching.html#teaching-assistant-bioinformatics",
+    "title": "Teaching & Mentoring",
+    "section": "Teaching Assistant — Bioinformatics",
+    "text": "Teaching Assistant — Bioinformatics\nUniversity of Namur, Belgium · Master’s Biomedicine Programme · 2024\nDelivered practical bioinformatics training covering:\n\nNGS technologies and RNA-seq analysis\nR and Bioconductor\nSequence alignment and phylogenetics\nAlphaFold structure prediction\nPyMOL scripting and structural visualisation\n\nGuided students through computational exercises using biological datasets, connecting theory with reproducible workflows and interpretation."
+  },
+  {
+    "objectID": "teaching.html#thesis-supervision",
+    "href": "teaching.html#thesis-supervision",
+    "title": "Teaching & Mentoring",
+    "section": "Thesis supervision",
+    "text": "Thesis supervision\nShiraz University of Medical Sciences, Iran · 2023–2025\nSupervised two graduate research theses, one PhD and one MSc, providing scientific and technical guidance in computational biology, bioinformatics analysis, research methodology, interpretation, and scientific communication."
+  },
+  {
+    "objectID": "teaching.html#researcher-training",
+    "href": "teaching.html#researcher-training",
+    "title": "Teaching & Mentoring",
+    "section": "Researcher training",
+    "text": "Researcher training\nAt Shiraz University of Medical Sciences and during postdoctoral research, I also supported graduate researchers and multidisciplinary teams with bioinformatics methods, HPC-based analysis, workflow execution, and data interpretation."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "BIOLOGICAL QUESTIONS · COMPUTATIONAL METHODS · DISCOVERY\n\nMy research experience spans molecular biology, transcriptomics, proteomics, multi-omics integration, machine learning, and structural biology. Across these fields, I use computational approaches to investigate biological mechanisms, discover candidate biomarkers, and connect molecular patterns with experimental evidence.\n\n\n01\n\n\n\nMulti-omics & neuroinflammation\n\nI have worked on transcriptomic and proteomic integration in tauopathy and Alzheimer’s disease research, investigating molecular signatures associated with tau-driven neuroinflammation and candidate biomarkers including GBP2B.\nMethods: RNA-seq, differential expression, pathway enrichment, cell-type deconvolution, LC-MS/MS, proteomics, multi-omics integration, biomarker evaluation.\nGBP2B olfactory tauopathy project\n\n\n\n\n02\n\n\n\nTranscriptomics, machine learning & biomarker discovery\n\nI develop computational approaches for analysing high-dimensional gene-expression datasets, integrating multiple studies, selecting features, and evaluating predictive models for biomarker discovery.\nMethods: RNA-seq, GEO/TCGA data, limma, DESeq2, edgeR, WGCNA, scikit-learn, PyTorch, nested cross-validation, ROC/AUC.\n\n\n\n\n03\n\n\n\nStructural & computational biology\n\nDuring my postdoctoral research at the GIGA Center, University of Liège, I investigated NIK kinase structure–function relationships using protein structure prediction, molecular docking, interaction analysis, and computational mutagenesis, integrating predictions with experimental findings.\nMethods: AlphaFold, molecular docking, PyMOL, protein interaction analysis, computational mutagenesis, structure–function analysis.\n\n\n\n\n04\n\n\n\nProteomics & mass spectrometry\n\nMy work includes LC-MS/MS data processing and quantitative proteomics, including DDA and DIA datasets. I am also interested in data infrastructure and software that make mass spectrometry data easier to store, inspect, and analyse.\nMethods: LC-MS/MS, MaxQuant, PEAKS, MSstats, DEP, proDA, missing-data analysis, quantitative proteomics.\n\n\n\n\n05\n\n\n\nEarly development, molecular biology & epigenetics\n\nMy PhD research investigated early embryo development, implantation, uterine receptivity, and the molecular mechanisms associated with maternal metabolic disease. This work combined experimental molecular biology with quantitative and computational analysis.\nMethods: qPCR, Western blotting, immunohistochemistry, histology, stereology, GEO data mining, gene-expression and pathway analysis.\n\n\n\n\n06\n\n\n\nTranscriptomics in NAFLD progression\n\nA collaborative research project examining stage-associated molecular changes in fatty liver disease, with a focus on context-dependent inflammatory and proliferative responses involving CDKN1A and c-MYC.\nMethods: GEO datasets, differential expression, WGCNA, protein-interaction networks, pathway enrichment, experimental validation.\nAnalysis repository\n\n\n\n\n07\n\n\n\nEpigenetics of PTSD and neurodegeneration\n\nI combined three kinds of public data from blood samples of people with PTSD: gene expression, miRNA and DNA methylation. The goal was to understand why PTSD raises the risk of neurodegenerative disease. Genes targeted by the changed miRNAs were linked to several neurodegenerative diseases, and the APP/CaN/NFAT pathway was out of balance. The methylation enzymes DNMT3a and KMT2D were up, and the circadian gene CLOCK was up and hypomethylated. Together the results point to a feedback loop between oxidative stress, circadian rhythm, the miR-17 and miR-15/107 families, and these epigenetic enzymes.\nMethods: GEO data, integration of expression, miRNA and DNA methylation arrays, differential analysis, miRNA target analysis, pathway enrichment.\nBolouki A, Rahimi M, Azarpira N, Baghban F. Psychiatric Genetics (2023), 33(5):167–181. First author.\nPaper (DOI) · PubMed\n\n\n\n\n08\n\n\n\nAlcohol, cellular senescence and immune signaling\n\nA network analysis of gene expression data from alcohol use disorder. Alcohol changed the activity of many genes, especially those that control the cell cycle and cellular senescence. The affected pathways include NF-κB, FOXO, mTOR, P53, calcium and PPAR signaling. This points to possible targets for prevention and treatment. I advised the thesis behind this work.\nMethods: GEO microarray data, functional enrichment, WGCNA, module analysis, hub gene identification.\nMoosavi SS, Bolouki A, Azarpira N, Reiszadeh Jahromi S. Journal of Studies on Alcohol and Drugs (2026), 87(4):655–668.\nPaper (DOI)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Turning multi-omics data into biomarkers and tools you can trust.",
+    "section": "",
+    "text": "BIOINFORMATICS · COMPUTATIONAL BIOLOGY · MACHINE LEARNING FOR BIOMARKERS\n\n\n\nI’m Ayeh Bolouki, PhD, a computational biologist and bioinformatician. I work across transcriptomics, proteomics, and epigenomics, and I use machine learning with leakage-aware validation, so the biomarkers I find are less likely to be overfitted.\nI also build the software behind this work: reusable, tested pipelines and tools and data infrastructure such as RAPTOR, PTERO, and mzZarr. I combine biological reasoning with data science, so the results make sense to both bench scientists and engineers.\n\nExplore my work Get in touch\n\n\n\n\n\n\n\nayeh_bolouki.py\n↻ replay\n\n\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\nfrom passion import transform_data_into_discovery\nfrom curiosity import *\n\nclass AyehBolouki(ComputationalBiologist):\n    \"\"\"\n    INPUT:   raw big data, complex biological questions\n    PROCESS: Python + R + algorithms + coffee (almost always cold)\n    OUTPUT:  insights, tools, open source, publications\n    \"\"\"\n\n    name   = \"Ayeh Bolouki, PhD\"\n    title  = \"Computational Biologist & Bioinformatician\"\n    base   = \"Belgium\"\n    motto  = \"Making free science for everybody around the world\"\n    tools  = [\"RAPTOR\", \"PTERO\", \"mzZarr\", \"BondForge\"]\n    bridge = [\"wet-lab\", \"dry-lab\"]\n\n    def research(self, question):\n        while not solved:\n            self.code()\n            self.experiment()\n            self.iterate()\n        return breakthrough\n\n&gt;&gt;&gt; ayeh = AyehBolouki()\n&gt;&gt;&gt; ayeh.show_research()\n&gt;&gt;&gt; ayeh.show_software()\n&gt;&gt;&gt; ayeh.get_in_touch()\n&gt;&gt;&gt; \n\n● ayeh_bolouki.pyPython 3 · UTF-8 · Ln 29"
+  },
+  {
+    "objectID": "index.html#a-multidisciplinary-scientific-path",
+    "href": "index.html#a-multidisciplinary-scientific-path",
+    "title": "Turning multi-omics data into biomarkers and tools you can trust.",
+    "section": "A multidisciplinary scientific path",
+    "text": "A multidisciplinary scientific path\nFrom experimental molecular biology to computational and structural biology, my career has been shaped by one central interest: understanding biological systems and developing better ways to study them.\nI work at the intersection of bioinformatics, scientific data engineering, machine learning, and research software development. I enjoy translating scientific needs into computational workflows, analytical platforms, and open tools.\n\nWork areas Bioinformatics · Computational biology · Life-science data science · Machine learning & AI · Biomarker discovery · Multi-omics integration\nDiscover my research →"
+  },
+  {
+    "objectID": "index.html#selected-software-and-data-infrastructure",
+    "href": "index.html#selected-software-and-data-infrastructure",
+    "title": "Turning multi-omics data into biomarkers and tools you can trust.",
+    "section": "Selected software and data infrastructure",
+    "text": "Selected software and data infrastructure\n\n\n\nRNA-SEQ · MACHINE LEARNING\n\n\nRAPTOR\n\nA modular platform for reproducible RNA-seq analysis, multi-dataset integration, predictive modelling, and biomarker discovery.\nExplore RAPTOR\n\n\n\nSTRUCTURAL BIOINFORMATICS\n\n\nBondForge\n\nAn open-source Python toolkit for protein interaction analysis and computational assessment of mutation-associated structural effects.\nExplore BondForge\n\n\n\nMASS SPECTROMETRY\n\n\nPTERO\n\nA Python-based desktop application for mass spectrometry data handling and proteomics analysis.\nExplore PTERO\n\n\n\nDATA ENGINEERING · METADATA\n\n\nmzZarr\n\nA vendor-independent data format that keeps mass spectrometry data, its structure, and its metadata together, so large datasets stay organised and easy to share.\nExplore mzZarr\n\n\n\n\nCOLLABORATION & INQUIRIES\n\n\nBridging biological research and computational innovation.\nI am open to scientific collaborations and conversations around bioinformatics, research software, and reproducible computational workflows.\nContact me →"
+  },
+  {
+    "objectID": "index.html#bridging-biological-research-and-computational-innovation.",
+    "href": "index.html#bridging-biological-research-and-computational-innovation.",
+    "title": "Turning multi-omics data into biomarkers and tools you can trust.",
+    "section": "Bridging biological research and computational innovation.",
+    "text": "Bridging biological research and computational innovation.\nI am open to scientific collaborations and conversations around bioinformatics, research software, and reproducible computational workflows.\nContact me →"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "SCIENTIFIC COLLABORATION · RESEARCH SOFTWARE · BIOINFORMATICS\n\nI am based in Belgium and open to conversations about collaborative research, bioinformatics, computational biology, and scientific software development.\n\nAyeh Bolouki, PhD\nBioinformatics Specialist · Scientific Data Engineering · Computational Biology\n\nEmail: ayehbolouki1988@gmail.com\nGitHub: github.com/AyehBlk\nLinkedIn: Ayeh Bolouki\n\nLocation: Belgium\nWork authorisation: European Union\n\n\nThe LinkedIn link above is a general profile destination; replace it with your exact profile URL before publishing."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "SCIENTIFIC BACKGROUND · APPROACH · INTERESTS\nI am a bioinformatician and computational biologist with a PhD and more than six years of professional experience across academic research, postdoctoral appointments, bioinformatics platform management, and independent scientific software development.\nMy scientific journey began in experimental molecular biology. During my PhD, I investigated early mammalian development and the molecular mechanisms associated with reproductive dysfunction in a mouse model of maternal metabolic disease. Working at the bench gave me a strong appreciation of experimental design, biological complexity, and the practical needs of researchers.\nI gradually moved toward computational biology, where I found an opportunity to combine biological reasoning with programming, statistics, and data science. Since then, I have worked across transcriptomics, proteomics, multi-omics integration, machine learning, biomarker discovery, and structural bioinformatics.\nToday, I focus on both research analysis and the development of scientific software. I am particularly interested in transforming one-off analyses into modular, documented, tested, and reusable tools and automated workflows."
+  },
+  {
+    "objectID": "about.html#what-guides-my-work",
+    "href": "about.html#what-guides-my-work",
+    "title": "About",
+    "section": "What guides my work",
+    "text": "What guides my work\n\n\nBiology first\nComputational methods should answer meaningful biological questions. I aim to keep experimental context and biological interpretation central to every analysis.\n\n\nSoftware with purpose\nI build tools and design workflows around real research needs, with an emphasis on modular architecture, validation, testing, and maintainability.\n\n\nReproducibility by design\nTransparent workflows, data provenance, clear documentation, and FAIR data principles are essential to trustworthy research.\n\n\nCollaborative science\nI enjoy working between experimental researchers, bioinformaticians, software engineers, and data scientists, translating needs across disciplines."
+  },
+  {
+    "objectID": "about.html#areas-of-expertise-and-tools",
+    "href": "about.html#areas-of-expertise-and-tools",
+    "title": "About",
+    "section": "Areas of expertise and tools",
+    "text": "Areas of expertise and tools\nLanguages: Python, R, Bash, SQL\n\nBioinformatics and multi-omics\nI work across transcriptomics, epitranscriptomics, epigenomics, and proteomics, with a focus on RNA-seq, bulk and single-cell transcriptomics, differential expression, pathway analysis, and WGCNA.\n\nTranscriptomics (R): affy for microarray preprocessing, limma, DESeq2, edgeR, WGCNA\nSingle-cell transcriptomics: scRNA-seq analysis\nEpitranscriptomics: RNA modification analysis\nEpigenomics: DNA methylation and ChIP-seq analysis\nProteomics (R): MSnbase, limma\nMass spectrometry: LC-MS/MS, DDA/DIA, quantitative proteomics, data formats and processing\n\n\n\nMulti-omics integration\nI combine omics layers at three stages, depending on the question and the data.\n\nEarly integration (feature concatenation): join the omics features into one matrix before modelling, then use models such as elastic net or random forest. Tools: scikit-learn, glmnet\nIntermediate integration (joint latent models): learn shared factors across omics layers. Tools: MOFA2 (R) and mofapy2 (Python), mixOmics (DIABLO, sPLS-DA), iClusterPlus\nLate integration (separate models, combined predictions): train one model per omics layer, then combine their predictions by stacking or ensembling. Tools: scikit-learn\n\n\n\nMachine learning and statistics\nPredictive modelling, feature selection, nested cross-validation, ensemble learning, model evaluation, and biomarker discovery.\n\nPython: numpy, pandas, scikit-learn, scipy, matplotlib\nDeep learning: PyTorch, scikit-learn\n\n\n\nStructural bioinformatics\nAlphaFold, molecular docking, protein interactions, and computational mutagenesis.\n\nAlphaFold, PyMOL\n\n\n\nScientific software engineering\nSoftware architecture, package development, CLI and desktop applications, and testing.\n\nLanguages: Python, R\nVersion control and CI/CD: Git, GitHub Actions\nTesting: pytest\n\n\n\nScientific data engineering and data management\nData ingestion, ETL, harmonisation, metadata, validation, provenance, and FAIR data.\n\nData formats: Zarr, Apache Parquet\n\n\n\nPipelines and workflows\n\nWorkflow managers: Nextflow\nContainers and environments: Docker, Conda\nHigh-performance computing: SLURM"
+  },
+  {
+    "objectID": "about.html#beyond-the-code",
+    "href": "about.html#beyond-the-code",
+    "title": "About",
+    "section": "Beyond the code",
+    "text": "Beyond the code\nI value teaching, mentoring, and scientific communication. I have taught bioinformatics to Master’s students, supervised graduate research, and supported researchers in developing computational skills and interpreting biological data."
+  },
+  {
+    "objectID": "career.html",
+    "href": "career.html",
+    "title": "Career",
+    "section": "",
+    "text": "ACADEMIC RESEARCH · COMPUTATIONAL SCIENCE · SOFTWARE DEVELOPMENT\nMy career has evolved from experimental molecular biology to computational and structural biology, and then to scientific software engineering. Each role has added a different perspective on how computational methods can support research."
+  },
+  {
+    "objectID": "career.html#education",
+    "href": "career.html#education",
+    "title": "Career",
+    "section": "Education",
+    "text": "Education\n\nPhD, Clinical Biochemistry\nShiraz University of Medical Sciences, Iran · 2014–2020\n\n\nMSc, Biochemistry\nIran · 2010–2012\n\n\nBSc, Human Genetics\nIran · 2006–2010"
+  },
+  {
+    "objectID": "data-infrastructure.html",
+    "href": "data-infrastructure.html",
+    "title": "Data infrastructure",
+    "section": "",
+    "text": "DATA FORMATS · METADATA · OMICS DATA MANAGEMENT\nGood research software depends on well-structured data. This page collects the data infrastructure I design for omics research: formats and storage systems that keep large datasets, their structure, and their metadata organised, reproducible, and easy to share. More data infrastructure for omics is planned."
+  },
+  {
+    "objectID": "data-infrastructure.html#mzzarr",
+    "href": "data-infrastructure.html#mzzarr",
+    "title": "Data infrastructure",
+    "section": "mzZarr",
+    "text": "mzZarr\nA proposed vendor-independent mass spectrometry data format combining Zarr v3 numerical arrays with Apache Parquet metadata.\nThe v1.0 specification defines structured storage for mass-to-charge values, peak intensities, spectrum boundaries, and per-spectrum metadata, with optional ion-mobility support and data-integrity requirements.\nEngineering: Zarr v3, Apache Parquet, data schema design, metadata and provenance, data-integrity validation.\nGitHub repository"
+  },
+  {
+    "objectID": "data-infrastructure.html#data-management-principles",
+    "href": "data-infrastructure.html#data-management-principles",
+    "title": "Data infrastructure",
+    "section": "Data management principles",
+    "text": "Data management principles\nStructured schemas · Metadata and provenance · Data validation · Versioned specifications · Reproducible workflows · FAIR-aligned research data management"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "PEER-REVIEWED RESEARCH · PREPRINTS · MANUSCRIPTS\nMy publications reflect research across molecular biology, epigenetics, neuroinflammation, transcriptomics, and reproductive biology.\n11 peer-reviewed publications · 7 first-author publications, according to the CV supplied for this website."
+  },
+  {
+    "objectID": "publications.html#selected-first-author-publications",
+    "href": "publications.html#selected-first-author-publications",
+    "title": "Publications",
+    "section": "Selected first-author publications",
+    "text": "Selected first-author publications\n\nBolouki A, Dourte M, Dieu M, Magomadov M, Paître E, Suelves N, Renard P, Kienlen-Campard P. An Early Olfactory Transcriptomic Signature of Tauopathy: Gbp2b Emerges as a Candidate Biomarker of Tau-Driven Neuroinflammation. bioRxiv (2025). Preprint.\nBolouki A, Rahimi M, Azarpira N, Baghban F. Integrated multi-omics analysis identifies epigenetic alteration related to neurodegeneration development in post-traumatic stress disorder patients. Psychiatric Genetics (2023), 33(5):167–181. DOI\nBolouki A. Role of epigenetic modification in the intergeneration transmission of war trauma. Indian Journal of Clinical Biochemistry (2022).\nBolouki A, Zal F. Impact of war on fertility. Archives of Iranian Medicine (2020).\nBolouki A, Zal F, Mostafavi-pour Z, Bakhtari A. Protective effects of quercetin on uterine receptivity markers and blastocyst implantation rate in diabetic pregnant mice. Taiwanese Journal of Obstetrics and Gynecology (2020).\nBolouki A, Zal F, Alaee S. Ameliorative effects of quercetin on preimplantation embryo development in diabetic pregnant mice. Journal of Obstetrics and Gynaecology Research (2019).\nBolouki A, Zal F, Bordbar H. Ameliorative effects of quercetin on folliculogenesis in diabetic mice: a stereological study. Gynecological Endocrinology (2019)."
+  },
+  {
+    "objectID": "publications.html#selected-co-author-publications",
+    "href": "publications.html#selected-co-author-publications",
+    "title": "Publications",
+    "section": "Selected co-author publications",
+    "text": "Selected co-author publications\n\nMoosavi S, Bolouki A (thesis advisor), Azarpira N, Jahromi S. Transcriptomic Network Analysis Reveals Alcohol-Related Regulation of Cellular Senescence and Immune Signaling Pathways. Journal of Studies on Alcohol and Drugs (2026), 87(4):655–668. DOI\nGiroud J, Delvaux P, De Schutter C, Martin N, Rouget R, Bolouki A, et al. Targeting ATF6α attenuates UVB-induced senescence and improves skin homeostasis by controlling IL8. Cell Death & Disease (2025)."
+  },
+  {
+    "objectID": "publications.html#manuscripts-under-review-or-in-preparation",
+    "href": "publications.html#manuscripts-under-review-or-in-preparation",
+    "title": "Publications",
+    "section": "Manuscripts under review or in preparation",
+    "text": "Manuscripts under review or in preparation\n\nBolouki A, Moayedfard Z, Azarpira N. The CDKN1A-c-MYC Axis Controls Context-Dependent Inflammation and Proliferation in NAFLD Progression.\nBolouki A, Rahimi M, Shamsdin SA, Baghban F, Azarpira N. Integrative exosomics analysis uncovers immune regulatory roles of exosomal miRNAs derived from mDCs and T cells.\nBolouki A, Kasraeian M, Azarpira N. The miRNAs interactome analysis reveals a graft-host disease-like pattern in early-onset preeclampsia."
+  },
+  {
+    "objectID": "software.html",
+    "href": "software.html",
+    "title": "Software",
+    "section": "",
+    "text": "OPEN TOOLS · RESEARCH PLATFORMS · PROTEOMICS\nI design and develop scientific software that translates complex research requirements into practical, reproducible computational tools. My work ranges from bioinformatics platforms and machine-learning workflows to structural analysis utilities and proteomics data handling. My data formats are on the Data infrastructure page."
+  },
+  {
+    "objectID": "software.html#raptor",
+    "href": "software.html#raptor",
+    "title": "Software",
+    "section": "RAPTOR",
+    "text": "RAPTOR\nA Python-based platform for reproducible RNA-seq analysis, multi-dataset harmonisation, statistical modelling, and machine-learning-assisted biomarker discovery.\nInitiated in 2023 during my postdoctoral research at the University of Namur and UCLouvain, RAPTOR has continued to evolve through independent development. Its architecture includes reusable components for data acquisition, quality control, normalisation, transformation, dataset integration, meta-analysis, biomarker identification, and clinical validation workflows.\nEngineering: Python, scikit-learn, PyTorch, CLI, HPC/SLURM, PyPI, automated testing, CI/CD. The project includes a substantial automated test suite.\nGitHub repository"
+  },
+  {
+    "objectID": "software.html#bondforge",
+    "href": "software.html#bondforge",
+    "title": "Software",
+    "section": "BondForge",
+    "text": "BondForge\nAn open-source Python toolkit for automated analysis of protein interactions and computational assessment of mutagenesis effects.\nDeveloped during my postdoctoral appointment at the GIGA Center, University of Liège, BondForge supports the identification and characterisation of more than 20 types of protein interactions. It was applied to NIK kinase structure–function investigations, helping connect computational predictions with experimental research.\nEngineering: Python, AlphaFold, PyMOL, structural analysis, CLI development, modular components, reproducible workflows.\nProject information"
+  },
+  {
+    "objectID": "software.html#ptero",
+    "href": "software.html#ptero",
+    "title": "Software",
+    "section": "PTERO",
+    "text": "PTERO\nProteomics Tool for Exploratory Research & Optimisation — a Python-based desktop application for mass spectrometry data conversion, structured storage, spectral visualisation, and quantitative proteomics analysis.\nPTERO integrates data import and conversion workflows with mzZarr-based storage, spectrum exploration, peptide and protein identification review, abundance analysis, and statistical components for differential protein abundance.\nProject website · GitHub"
+  },
+  {
+    "objectID": "software.html#software-engineering-principles",
+    "href": "software.html#software-engineering-principles",
+    "title": "Software",
+    "section": "Software engineering principles",
+    "text": "Software engineering principles\nModular architecture · Automated testing · Version control · Documentation · Reproducible workflows · Data validation · Metadata and provenance · FAIR-aligned research data management"
+  }
+]
